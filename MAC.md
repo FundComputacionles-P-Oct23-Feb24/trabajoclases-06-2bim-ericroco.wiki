@@ -1,0 +1,4 @@
+![1](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/6718597a-f5da-4de1-80e9-5e7e000b91c8)
+![2](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/527ef12c-5db5-4c2e-945f-49f764d7b397)
+![3](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/69cc7719-225c-4818-92c3-520b951dac45)
+### Raspall, D. B. (2023, 11 diciembre). Apple MacOS: todas las versiones hasta la fecha, cómo saber la que estás usando y cómo actualizar el. . . Applesfera. https://www.applesfera.com/nuevo/versiones-macos-lista-completa-todas-versiones-e-historia-sistema-operativo-mac
