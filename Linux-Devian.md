@@ -1,1 +1,2 @@
 ![image](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/044a3e1b-2346-4fed-b85f-d03fdd8ace58)
+### colaboradores de Wikipedia. (2023, 20 noviembre). Proyecto Debian. Wikipedia, la enciclopedia libre. https://es.wikipedia.org/wiki/Proyecto_Debian
