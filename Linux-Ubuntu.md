@@ -1,0 +1,2 @@
+![image](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/85630c1d-4666-4341-aebe-2bc0d2c799e8)
+![image](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-ericroco/assets/103292880/914de7c6-4226-43d0-9449-30aa18ac0816)
